@@ -57,7 +57,6 @@ You'll need Python, a Google Cloud project with Earth Engine access, and a Gemin
 
 The project report describes case studies in Nashik, Pune, and Thane, Maharashtra, over 2018–2025. Available comparisons depend on each dataset's coverage and resolution. The dashboard reports district-level estimates, and the generated policy suggestions should be reviewed against local evidence before use in planning.
 
-**Report authors** — Prof. S. S. Banne, Shreyas Waral, Tuba Khan, Krish Kava, and Pranjal Tathe.
 
 ## Working User Interface
 
