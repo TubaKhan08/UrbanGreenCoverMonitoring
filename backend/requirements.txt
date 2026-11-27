@@ -1,0 +1,6 @@
+flask==3.0.0
+earthengine-api==0.1.370
+geopy==2.4.1
+google-generativeai==0.3.2
+python-dotenv==1.0.0
+

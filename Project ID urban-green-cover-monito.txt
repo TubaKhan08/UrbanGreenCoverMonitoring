@@ -1,0 +1,7 @@
+Project ID: urban-green-cover-monitor 
+
+ai studio api key: [REDACTED]
+
+set GOOGLE_API_KEY=[REDACTED]
+
+gemini-2.5-flash
